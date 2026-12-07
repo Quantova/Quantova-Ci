@@ -108,3 +108,7 @@ A gate that has never fired is not yet a gate. The `docs` directory records that
 ## Governance and license
 
 Governed by the crypto policy, POLICY-crypto, in the Quantova-Specs repository, whose executable form lives here. Commits are authored by the owner only. Dual licensed under Apache 2.0 and MIT.
+
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
